@@ -17,18 +17,18 @@ export const projects: Project[] = [
     title: 'JFN Center\n Site Demo ',
     description:
       "Refonte ergonomique pour le centre JFN. Une architecture d'information pensée pour faciliter l'accès aux programmes de son centre de formation et ceux d'incubation de projet dans le but de booster les inscriptions en ligne.",
-    link: 'https://jfncenter-demo.onrender.com/',
+    link: 'https://jfncenter.vercel.app/',
     featured: true,
   },
-  {
-    id: 2,
-    image: '/assets/Images/destockage.png',
-    alt: 'Landing page Destockage Alimentaire',
-    title: 'Destockage Alimentaire\nE-commerce',
-    description:
-      "Solution française d'e-commerce de déstockage alimentaire. Une interface optimisée pour l'achat immédiat et la navigation par catégories, alliant performance commerciale et engagement contre le gaspillage.",
-    link: 'https://destockagealimentaireprixmini.com/',
-  },
+  // {
+  //   id: 2,
+  //   image: '/assets/Images/destockage.png',
+  //   alt: 'Landing page Destockage Alimentaire',
+  //   title: 'Destockage Alimentaire\nE-commerce',
+  //   description:
+  //     "Solution française d'e-commerce de déstockage alimentaire. Une interface optimisée pour l'achat immédiat et la navigation par catégories, alliant performance commerciale et engagement contre le gaspillage.",
+  //   link: 'https://destockagealimentaireprixmini.com/',
+  // },
   {
     id: 3,
     image: '/assets/Images/Foprolux.png',

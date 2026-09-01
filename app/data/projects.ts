@@ -71,6 +71,33 @@ export const projects: Project[] = [
     link: 'https://www.fileopdf.com',
     featured: true,
   },
+    {
+    id: 8,
+    image: '/assets/Images/optimizer-agency.png',
+    alt: 'Optimizer Agency',
+    title: 'Optimizer Agency \n Site vitrine Agence',
+    description:
+      "Conception d'un site vitrine pour une agence de branding et marketing digital. Une structure pensée pour présenter les services (stratégie de marque, design web, réseaux sociaux, publicité) et mettre en avant des résultats clients chiffrés afin de renforcer la crédibilité de l'agence.",
+    link: 'https://organizer-agency-sarl.vercel.app/',
+  },
+  {
+    id: 9,
+    image: '/assets/Images/lotin-corp.png',
+    alt: 'Lotin Corp Agence de Branding',
+    title: 'Lotin Corp \n Site vitrine Agence',
+    description:
+      "Création d'un site vitrine pour une agence de branding stratégique. Une mise en page pensée pour présenter le framework propriétaire de l'agence, son portfolio de projets et ses études de cas dans le but d'attirer des dirigeants de PME en quête de positionnement.",
+    link: 'https://lotin-corp.vercel.app/',
+  },
+  {
+    id: 10,
+    image: '/assets/Images/lead-communications.png',
+    alt: 'LEADCOMMUNICATIONS Agence',
+    title: 'LEADCOMMUNICATIONS \n Site vitrine Agence',
+    description:
+      "Conception d'un site vitrine pour une agence de communication-marketing intégrée basée à Douala. Une structure pensée pour présenter les six pôles de services de l'agence (branding, marketing digital, production audiovisuelle...) et générer des demandes de devis.",
+    link: 'https://lead-communication.vercel.app/',
+  },
 ];
 
 // Projets mis en avant sur la home (max 3)

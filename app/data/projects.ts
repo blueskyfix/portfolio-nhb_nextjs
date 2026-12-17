@@ -36,19 +36,19 @@ export const projects: Project[] = [
     image: '/assets/Images/mboa-237.png',
     type: 'Application web',
     alt: 'Mboa Food Espace restaurant',
-    title: 'Mboa 237 \n Espace restaurant',
+    title: 'Mboa Food 237 \n Gestion de restaurant',
     description:
-      "Application web Mboa Food pour les restaurants camerounais : un espace personnel avec connexion par numéro de téléphone ou email, pensé pour un usage simple sur mobile.",
+      "Application web de gestion de restaurant. Un tableau de bord suit en direct le chiffre d'affaires, les commandes et la cuisine, avec la gestion des tables, des plats, des provisions, des codes QR, des ventes, de l'équipe et des succursales.",
     link: 'https://restaurant-kappa-flame-64.vercel.app/',
   },
   {
     id: 13,
     image: '/assets/Images/keyce.png',
     type: 'Application web',
-    alt: 'Keyce App Bal du Parrainage',
-    title: 'Keyce App \n Espace BDE',
+    alt: 'Keyce App Bureau des Étudiants',
+    title: 'Keyce App \n PWA du Bureau des Étudiants',
     description:
-      "Application réservée au BDE de Keyce Informatique pour le Bal du Parrainage, avec une connexion sécurisée et une interface claire.",
+      "Application PWA du Bureau des Étudiants de Keyce Informatique, installable sur mobile. Elle regroupe plusieurs modules : génération de tickets pour les événements, gestion des clubs, et d'autres outils pour le quotidien du BDE.",
     link: 'https://keyce.vercel.app/',
   },
   {
@@ -125,9 +125,9 @@ export const projects: Project[] = [
     image: '/assets/Images/lotin-corp.png',
     type: 'Site vitrine',
     alt: 'Lotin Corp Agence de Branding',
-    title: 'Lotin Corp \n Site vitrine',
+    title: 'Lotin Corp \n Refonte de site web',
     description:
-      "Site d'une agence de branding de Douala. Il présente son framework BIDS™, ses solutions, ses réalisations et un blog, avec des appels à l'action pour réserver une consultation ou un audit.",
+      "Refonte du site lotincorp.biz pour améliorer son UX/UI. Une navigation et des appels à l'action repensés guident naturellement les visiteurs vers la prise de contact, afin de les convertir en clients de l'agence de branding.",
     link: 'https://lotincorp.vercel.app/',
   },
   {

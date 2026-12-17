@@ -133,7 +133,34 @@ const jsonLd = {
 export default function RootLayout({children,}: {children: React.ReactNode}) {
   return (
     <html lang="fr">
-      <body><GoogleAnalytics />
+      <body>
+              <div id="loader" role="status" aria-label="Chargement du site" suppressHydrationWarning>
+                <svg className="loader-ring" viewBox="0 0 60 60" aria-hidden="true">
+                  <circle cx="30" cy="30" r="26" className="loader-track" />
+                  <circle cx="30" cy="30" r="26" className="loader-fill" id="loaderFill" transform="rotate(-90 30 30)" suppressHydrationWarning />
+                  {/* clin d'œil ;) affiché quand le cercle est plein */}
+                  <circle cx="23" cy="25" r="2.4" className="loader-eye" />
+                  <circle cx="37" cy="25" r="2.4" className="loader-eye loader-wink" />
+                  <path d="M21 34 Q30 43 39 34" className="loader-mouth" />
+                </svg>
+              </div>
+              {/* progression = images chargées + polices prêtes ; 100 % au "load", 8 s max pour ne jamais bloquer */}
+              <script dangerouslySetInnerHTML={{ __html: `(function(){
+var C=163.36,shown=0,finished=false,f=document.getElementById('loaderFill');
+function set(p){shown=Math.max(shown,p);if(f)f.style.strokeDashoffset=C*(1-shown)}
+var t=setInterval(function(){
+  var imgs=document.images,ok=0;for(var i=0;i<imgs.length;i++)if(imgs[i].complete)ok++;
+  var fonts=document.fonts&&document.fonts.status==='loaded'?1:0;
+  set(Math.min(0.95,(ok+fonts)/(imgs.length+1)));
+},100);
+function done(){if(finished)return;finished=true;clearInterval(t);set(1);
+  var l=document.getElementById('loader');if(!l)return;
+  setTimeout(function(){l.classList.add('full')},350);
+  setTimeout(function(){l.classList.add('done')},1800)}
+if(document.readyState==='complete')done();else addEventListener('load',done);setTimeout(done,8000);
+})()` }} />
+              <noscript><style>{`#loader{display:none}`}</style></noscript>
+              <GoogleAnalytics />
               <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}/> {/*SEO*/}
               {children}</body>
     </html>

@@ -62,9 +62,9 @@ body {
 }
 #loader.done { opacity: 0; visibility: hidden; }
 .loader-ring {
-  width: 64px;
-  height: 64px;
-  filter: drop-shadow(0 0 8px rgba(162, 89, 255, 0.45));
+  width: 50vmin; /* moitié de la plus petite dimension de l'écran */
+  height: 50vmin;
+  filter: drop-shadow(0 0 1.5vmin rgba(162, 89, 255, 0.45));
 }
 .loader-track, .loader-fill { fill: none; stroke-width: 3; }
 .loader-track { stroke: rgba(162, 89, 255, 0.15); }

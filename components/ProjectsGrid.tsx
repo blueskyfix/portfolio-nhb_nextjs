@@ -9,9 +9,11 @@ export default function ProjectsGrid() {
   const [list, setList] = useState<Project[]>(projects)
   const [type, setType] = useState('Tous')
 
-  // Ordre aléatoire après le montage : évite l'écart serveur/client (hydratation)
+  // Projets mis en avant en tête (ordre du fichier), le reste en aléatoire après le montage
+  // (évite l'écart serveur/client à l'hydratation)
   useEffect(() => {
-    setList([...projects].sort(() => Math.random() - 0.5))
+    const rest = projects.filter((p) => !p.featured).sort(() => Math.random() - 0.5)
+    setList([...projects.filter((p) => p.featured), ...rest])
   }, [])
 
   const shown = type === 'Tous' ? list : list.filter((p) => p.type === type)

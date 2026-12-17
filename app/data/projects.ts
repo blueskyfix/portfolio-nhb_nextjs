@@ -12,6 +12,38 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: 7,
+    image: '/assets/Images/fileo.png',
+    type: 'Application web',
+    alt: 'FileoPDF',
+    title: 'FileoPDF \n Hub de traitement de document',
+    description:"Création d’un site ergonomique pour FileoPDF. Une structure pensée pour faciliter l’accès aux fonctionnalités de conversion, d’édition et de sécurisation des documents, afin de mieux présenter leurs outils et offres aux professionnels et particuliers.",
+    link: 'https://www.fileopdf.com',
+    featured: true,
+  },
+  {
+    id: 12,
+    image: '/assets/Images/mboa-237.png',
+    type: 'Application web',
+    alt: 'Mboa Food Espace restaurant',
+    title: 'Mboa Food 237 \n Gestion de restaurant',
+    description:
+      "Application web de gestion de restaurant. Un tableau de bord suit en direct le chiffre d'affaires, les commandes et la cuisine, avec la gestion des tables, des plats, des provisions, des codes QR, des ventes, de l'équipe et des succursales.",
+    link: 'https://restaurant-kappa-flame-64.vercel.app/',
+    featured: true,
+  },
+      {
+    id: 8,
+    image: '/assets/Images/optimizer-agency.png',
+    type: 'Site vitrine',
+    alt: 'Optimizer Agency',
+    title: 'Optimizer Agency \n Site vitrine Demo',
+    description:
+      "Conception d'un site vitrine pour une agence de branding et marketing digital. Une structure pensée pour présenter les services (stratégie de marque, design web, réseaux sociaux, publicité) et mettre en avant des résultats clients chiffrés afin de renforcer la crédibilité de l'agence.",
+    link: 'https://organizer-agency-sarl.vercel.app/',
+    featured: true,
+  },
+  {
     id: 14,
     image: '/assets/Images/traci.png',
     type: 'Site vitrine',
@@ -32,16 +64,6 @@ export const projects: Project[] = [
     link: 'https://makekse10.vercel.app/',
   },
   {
-    id: 12,
-    image: '/assets/Images/mboa-237.png',
-    type: 'Application web',
-    alt: 'Mboa Food Espace restaurant',
-    title: 'Mboa Food 237 \n Gestion de restaurant',
-    description:
-      "Application web de gestion de restaurant. Un tableau de bord suit en direct le chiffre d'affaires, les commandes et la cuisine, avec la gestion des tables, des plats, des provisions, des codes QR, des ventes, de l'équipe et des succursales.",
-    link: 'https://restaurant-kappa-flame-64.vercel.app/',
-  },
-  {
     id: 13,
     image: '/assets/Images/keyce.png',
     type: 'Application web',
@@ -60,17 +82,7 @@ export const projects: Project[] = [
     description:
       "Refonte ergonomique pour le centre JFN. Une architecture d'information pensée pour faciliter l'accès aux programmes de son centre de formation et ceux d'incubation de projet dans le but de booster les inscriptions en ligne.",
     link: 'https://jfncenter.vercel.app/',
-    featured: true,
   },
-  // {
-  //   id: 2,
-  //   image: '/assets/Images/destockage.png',
-  //   alt: 'Landing page Destockage Alimentaire',
-  //   title: 'Destockage Alimentaire\nE-commerce',
-  //   description:
-  //     "Solution française d'e-commerce de déstockage alimentaire. Une interface optimisée pour l'achat immédiat et la navigation par catégories, alliant performance commerciale et engagement contre le gaspillage.",
-  //   link: 'https://destockagealimentaireprixmini.com/',
-  // },
   {
     id: 3,
     image: '/assets/Images/Foprolux.png',
@@ -88,27 +100,6 @@ export const projects: Project[] = [
     title: 'K-Shop \n Boutique E-commerce',
     description:"Conception d’une boutique en ligne moderne pensée pour offrir une navigation simple et rapide. Une interface claire, orientée conversion, permettant de mettre en valeur les produits et de faciliter l’expérience d’achat sur mobile comme sur ordinateur.",
     link: 'https://k-shop.gt.tc',
-    featured: true,
-  },
-      {
-    id: 8,
-    image: '/assets/Images/optimizer-agency.png',
-    type: 'Site vitrine',
-    alt: 'Optimizer Agency',
-    title: 'Optimizer Agency \n Site vitrine Demo',
-    description:
-      "Conception d'un site vitrine pour une agence de branding et marketing digital. Une structure pensée pour présenter les services (stratégie de marque, design web, réseaux sociaux, publicité) et mettre en avant des résultats clients chiffrés afin de renforcer la crédibilité de l'agence.",
-    link: 'https://organizer-agency-sarl.vercel.app/',
-  },
-  {
-    id: 7,
-    image: '/assets/Images/fileo.png',
-    type: 'Application web',
-    alt: 'FileoPDF',
-    title: 'FileoPDF \n Hub de traitement de document',
-    description:"Création d’un site ergonomique pour FileoPDF. Une structure pensée pour faciliter l’accès aux fonctionnalités de conversion, d’édition et de sécurisation des documents, afin de mieux présenter leurs outils et offres aux professionnels et particuliers.",
-    link: 'https://www.fileopdf.com',
-    featured: true,
   },
   {
     id: 10,
@@ -139,6 +130,15 @@ export const projects: Project[] = [
     description:"Création d’une plateforme de vente en ligne moderne, conçue pour attirer l’attention, mettre en avant les offres et transformer les visiteurs en clients. Une expérience utilisateur simple et persuasive, adaptée au mobile et aux objectifs de performance commerciale.",
     link: 'https://therezamarket237.com/',
   },
+  // {
+  //   id: 2,
+  //   image: '/assets/Images/destockage.png',
+  //   alt: 'Landing page Destockage Alimentaire',
+  //   title: 'Destockage Alimentaire\nE-commerce',
+  //   description:
+  //     "Solution française d'e-commerce de déstockage alimentaire. Une interface optimisée pour l'achat immédiat et la navigation par catégories, alliant performance commerciale et engagement contre le gaspillage.",
+  //   link: 'https://destockagealimentaireprixmini.com/',
+  // },
 ];
 
 // Projets mis en avant sur la home (max 3)
